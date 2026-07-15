@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <!-- Integración de Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tu archivo de estilos personalizados para toques finales (como colores o fuentes) -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos personalizados */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .footer-link {
+            margin: 0 10px;
+        }
+
+        .bottom-container {
+            background-color: #ff9100;
+            padding: 50px 0 20px;
+            text-align: center;
+        }
+
+        nav a {
+            margin-right: 0.75rem;
+            color: #ed4f06;
+            text-decoration: none;
+        }
+
+        .btn:hover {
+            background: #ff9100;
+            background-image: linear-gradient(to bottom, #ff9100, #FF7A00);
+            text-decoration: none;
+        }
+
+        .a:hover {
+            color: #e6e2dd;
+        }
+
+        .btn {
+            background: #ff9100;
+            background-image: linear-gradient(to bottom, #ff9100, #d87a22);
+            -moz-border-radius: 8;
+            border-radius: 8px;
+            font-family: "Montserrat", sans-serif;
+            color: #ffffff;
+            font-size: 20px;
+            padding: 10px 20px 10px 20px;
+            text-decoration: none;
+        }
+
+        h1 {
+            color: #ff9100;
+            font-family: "Montserrat", sans-serif;
+        }
+
+        h2 {
+            color: #ff9100;
+            font-family: "Montserrat", sans-serif;
+        }
+
+        h3 {
+            color: #bf7b23;
+            font-family: "Montserrat", sans-serif;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Sección Hero (Estilo Jumbotron de Bootstrap) -->
+    <div class="container my-5">
+        <div class="p-5 text-center bg-body-tertiary rounded-3 shadow-sm border">
+            <!-- Imagen circular para igualar el estilo del ejemplo de App Brewery -->
+            <img src="./assets/images/perfil.png" alt="Foto de Jaime" class="rounded-circle mb-4 shadow" width="180"
+                height="180" style="object-fit: cover;">
+            <h1 class="text-body-emphasis display-4 fw-bold">Hola, soy Jaime.</h1>
+            <p class="lead text-muted">Ingeniero en Electrónica y Telecomunicaciones</p>
+            <p class="fs-5 mx-auto" style="max-width: 600px;">
+                Me apasionan los datos, la automatización y el desarrollo de soluciones tecnológicas.
+            </p>
+            <nav aria-label="Navegación del sitio">  
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                    class="bi bi-toggle2-on" viewBox="0 0 16 16">
+                    <path d="M7 5H3a3 3 0 0 0 0 6h4a5 5 0 0 1-.584-1H3a2 2 0 1 1 0-4h3.416q.235-.537.584-1" />
+                    <path d="M16 8A5 5 0 1 1 6 8a5 5 0 0 1 10 0" />
+                </svg>
+                <a href="./public/index_eng.html">Eng</a>
+                <!-- Puedes agregar más páginas: projects.html, portfolio.html, etc. -->
+            </nav>
+        </div>
+    </div>
+
+    <main class="container">
+        <!-- Sección Sobre Mí -->
+        <div class="row mb-5 align-items-center text-center">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="mb-4 fw-normal">Sobre Mí</h2>
+                <p class="lead">
+                    Cuento con maestrías en TIC y Matemáticas. Disfruto optimizando procesos, ya sea gestionando flujos
+                    de datos, escribiendo código o aprendiendo nuevas tecnologías web para crear aplicaciones más
+                    eficientes.
+                </p>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Proyectos y Habilidades (Usando Bootstrap Cards en un Grid) -->
+        <h2 class="text-center mb-5 fw-normal">Mis Habilidades y Proyectos</h2>
+        <div class="row g-4">
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 bg-light p-3">
+                    <div class="card-body">
+                        <h4 class="card-title fw-semibold">Automatización de Datos</h4>
+                        <p class="card-text">Creación de flujos de trabajo automatizados y herramientas a medida
+                            utilizando Google Sheets, AppScript y AppSheets para mejorar la eficiencia operativa.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 bg-light p-3">
+                    <div class="card-body">
+                        <h4 class="card-title fw-semibold">Diseño de Redes GPON</h4>
+                        <p class="card-text">Proyección de redes de fibra óptica en AutoCAD. Asignación de puntos
+                            exactos para ubicar cada dispositivo con su respectiva área, permitiendo que si a futuro se
+                            necesita variar, solo se deban cambiar las coordenadas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 bg-light p-3">
+                    <div class="card-body">
+                        <h4 class="card-title fw-semibold">Scripts para Entretenimiento</h4>
+                        <p class="card-text">Desarrollo de scripts altamente optimizados capaces de generar miles de
+                            cartones únicos para la gestión de eventos de bingo online.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 bg-light p-3">
+                    <div class="card-body">
+                        <h4 class="card-title fw-semibold">Creación de Contenido</h4>
+                        <p class="card-text">Administración y creación de contenido educativo sobre tecnología y datos
+                            en el canal de YouTube <em>@jaime_israel</em>.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Sección de Currículum y Contacto -->
+        <div class="row text-center mb-5">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h3 class="fw-normal">Currículum</h3>
+                <p class="text-muted">Conoce mi experiencia laboral y formación completa.</p>
+                <a href="https://jizquierdo1987.github.io/resumeJaime/" class="btn a">Ver Currículum</a>
+            </div>
+            <div class="col-md-6">
+                <h3 class="fw-normal">Contacto</h3>
+                <p class="text-muted">¿Interesado en tecnología, datos o automatización?</p>
+                <a href="mailto:jaisizqu87@gmail.com" class="btn a">Ponte en contacto</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <div class="bottom-container">
+        <a class="footer-link" href="https://www.linkedin.com/in/jaimeisrael/">LinkedIn</a>
+        <a class="footer-link" href="https://x.com/izquierdo_jaime/">X</a>
+        <a class="footer-link" href="https://www.youtube.com/@jaime_israel/">YouTube</a>
+        <a class="footer-link" href="https://jaimeisrael87.blogspot.com/">Website</a>
+        <p class="copyright">© Jaime Izquierdo.</p>
+    </div>
+
+    <!-- Bootstrap JS (Opcional, pero recomendado si agregas menús desplegables en el futuro) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

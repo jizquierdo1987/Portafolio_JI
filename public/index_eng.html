@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Integración de Bootstrap 5.3 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Tu archivo de estilos personalizados para toques finales (como colores o fuentes) -->
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Estilos personalizados */
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f9fa;
+        }
+
+        .footer-link {
+            margin: 0 10px;
+        }
+
+        .bottom-container {
+            background-color: #ff9100;
+            padding: 50px 0 20px;
+            text-align: center;
+        }
+
+        nav a {
+            margin-right: 0.75rem;
+            color: #0366d6;
+            text-decoration: none;
+        }
+        .btn:hover {
+            background: #ff9100;
+            background-image: linear-gradient(to bottom, #ff9100, #FF7A00);
+            text-decoration: none;
+        }
+        .a:hover {
+            color: #e6e2dd;
+        }
+        .btn {
+            background: #ff9100;
+            background-image: linear-gradient(to bottom, #ff9100, #d87a22);
+            -moz-border-radius: 8;
+            border-radius: 8px;
+            font-family: "Montserrat", sans-serif;
+            color: #ffffff;
+            font-size: 20px;
+            padding: 10px 20px 10px 20px;
+            text-decoration: none;
+        }
+        h1 {
+            color: #ff9100;
+            font-family: "Montserrat", sans-serif;
+        }
+        h2 {
+            color: #ff9100;
+            font-family: "Montserrat", sans-serif;
+        }
+        h3 {
+            color: #bf7b23;
+            font-family: "Montserrat", sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Sección Hero (Estilo Jumbotron de Bootstrap) -->
+    <div class="container my-5">
+        <div class="p-5 text-center bg-body-tertiary rounded-3 shadow-sm border">
+            <!-- Imagen circular para igualar el estilo del ejemplo de App Brewery -->
+            <img src="../assets/images/perfil.png" alt="Foto de Jaime" class="rounded-circle mb-4 shadow" width="180" height="180" style="object-fit: cover;">
+            <h1 class="text-body-emphasis display-4 fw-bold">Hi, I'm Jaime.</h1>
+            <p class="lead text-muted">Electronics and Telecommunications Engineer</p>
+            <p class="fs-5 mx-auto" style="max-width: 600px;">
+                I'm passionate about data, automation, and developing technological solutions.
+            </p>
+        </div>
+    </div>
+
+    <main class="container">
+        <!-- Sección Sobre Mí -->
+        <div class="row mb-5 align-items-center text-center">
+            <div class="col-lg-8 mx-auto">
+                <h2 class="mb-4 fw-normal">About Me</h2>
+                <p class="lead">
+                    I hold master's degrees in ICT and Mathematics. I enjoy optimizing processes, whether it's managing data flows, writing code, or learning new web technologies to create more efficient applications.
+                </p>
+            </div>
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Proyectos y Habilidades (Usando Bootstrap Cards en un Grid) -->
+        <h2 class="text-center mb-5 fw-normal">My Skills and Projects</h2>
+        <div class="row g-4">
+            
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 bg-light p-3">
+                    <div class="card-body">
+                        <h4 class="card-title fw-semibold">Data Automation</h4>
+                        <p class="card-text">Creation of automated workflows and custom tools using Google Sheets, AppScript, and AppSheets to improve operational efficiency.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 bg-light p-3">
+                    <div class="card-body">
+                        <h4 class="card-title fw-semibold">GPON Network Design</h4>
+                        <p class="card-text">Projection of fiber optic networks in AutoCAD. Assignment of exact points to locate each device with its respective area, allowing for future changes by simply modifying the coordinates.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 bg-light p-3">
+                    <div class="card-body">
+                        <h4 class="card-title fw-semibold">Scripts for Entertainment</h4>
+                        <p class="card-text">Development of highly optimized scripts capable of generating thousands of unique cards for managing online bingo events.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6">
+                <div class="card h-100 shadow-sm border-0 bg-light p-3">
+                    <div class="card-body">
+                        <h4 class="card-title fw-semibold">Content Creation</h4>
+                        <p class="card-text">Management and creation of educational content on technology and data on the YouTube channel <em>@jaime_israel</em>.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <hr class="my-5">
+
+        <!-- Sección de Currículum y Contacto -->
+        <div class="row text-center mb-5">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h3 class="fw-normal">Curriculum</h3>
+                <p class="text-muted">Learn about my work experience and complete education.</p>
+                <a href="https://jizquierdo1987.github.io/resumeJaime/public/english_resume.html" class="btn a">View Resume</a>
+            </div>
+            <div class="col-md-6">
+                <h3 class="fw-normal">Contact</h3>
+                <p class="text-muted">Interested in technology, data, or automation?</p>
+                <a href="mailto:jaisizqu87@gmail.com" class="btn a">Get in Touch</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <div class="bottom-container">
+    <a class="footer-link" href="https://www.linkedin.com/in/jaimeisrael/">LinkedIn</a>
+    <a class="footer-link" href="https://x.com/izquierdo_jaime/">X</a>
+    <a class="footer-link" href="https://www.youtube.com/@jaime_israel/">YouTube</a>
+    <a class="footer-link" href="https://jaimeisrael87.blogspot.com/">Website</a>
+    <p class="copyright">© Jaime Izquierdo.</p>
+    </div>
+
+    <!-- Bootstrap JS (Opcional, pero recomendado si agregas menús desplegables en el futuro) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
